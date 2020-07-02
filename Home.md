@@ -3,11 +3,12 @@
 
 ## Índice 
 **Sobre PADeCI**
-- [¿Qué es PADeCI?](https://github.com/RMedina19/example_demog-mx/wiki/Sobre-PADeCI)
+- [¿Qué es PADeCI?](https://github.com/PADeCI/covid19-mx-data/wiki/Presentaci%C3%B3n-de-PADeCI)
 
 **Sobre el respositorio demog-mx**
-- [Descripción de las carpetas](https://github.com/RMedina19/example_demog-mx/wiki/Descripci%C3%B3n-de-las-carpetas-del-repositorio)
-- [Manual de uso del repositorio](https://github.com/RMedina19/example_demog-mx/wiki/Manual-de-uso)
+- [Descripción de las carpetas](https://github.com/PADeCI/covid19-mx-data/wiki/Descripci%C3%B3n-de-las-carpetas-del-repositorio)
+- [Manual de uso del repositorio](https://github.com/PADeCI/covid19-mx-data/wiki/Manual-de-uso-del-repositorio)
 
 **Nota metodológica**
-- [Fuente de los datos](https://github.com/RMedina19/example_demog-mx/wiki/Fuente-de-los-datos)
+- [Fuente de los datos](https://github.com/PADeCI/covid19-mx-data/wiki/Fuente-de-los-datos)
+- [Municipios de la ZMVM](https://github.com/PADeCI/covid19-mx-data/wiki/Municipios-de-la-Zona-Metropolitana-del-Valle-de-M%C3%A9xico-(ZMVM))
