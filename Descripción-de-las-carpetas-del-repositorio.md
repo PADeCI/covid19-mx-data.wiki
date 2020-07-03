@@ -1,4 +1,4 @@
-**1. Analysis:** Esta carpeta contiene dos archivos de código en R que lidian con la limpieza de datos a nivel municipal y a nivel estatal (aquí se incluye también información nacional y de la Zona Metropolitana del Valle de México o _ZMVM_).
+**1. Analysis:** Esta carpeta contiene archivos de código en R que lidian con la limpieza de datos a nivel municipal y a nivel estatal (aquí se incluye también información nacional y de la Zona Metropolitana del Valle de México o _ZMVM_).
 
 **2. Automatization:** La carpeta de de automatización incluye varios archivos de código en R que automatizan tareas tales como descargar los datos oficiales, compararlos con los datos generados por los códigos de limpieza e incluso generar reportes diarios, entre otros.
 
